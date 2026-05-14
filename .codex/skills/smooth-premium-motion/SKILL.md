@@ -147,3 +147,37 @@ Before finishing:
 6. Check whether modals, dropdowns, menus, and overlays animate cleanly.
 7. Remove chaotic, cheap, or distracting motion.
 8. Keep the final motion polished and premium.
+
+## Page appearance and first-load motion
+
+When the interface first appears:
+
+- Avoid abrupt instant rendering if animation improves perceived quality.
+- Use smooth page appearance transitions.
+- Use subtle fade-in, opacity, translate, or blur transitions for first-load rendering.
+- Sections may appear progressively with restrained stagger when appropriate.
+- Large layouts should feel like they settle smoothly into place.
+- Route transitions should feel calm and polished.
+- Avoid chaotic entrance animations from multiple directions.
+- Avoid exaggerated zooms or dramatic cinematic motion unless explicitly requested.
+- Initial appearance should feel premium, stable, and intentional.
+
+## Section reveal behavior
+
+For content sections and cards:
+
+- Use subtle stagger only when it improves readability.
+- Keep reveal motion restrained.
+- Prefer soft opacity and translate transitions.
+- Avoid aggressive spring chains or bouncing sequences.
+- Important content should appear clearly and smoothly.
+
+## Loading and hydration feel
+
+The interface should never feel visually broken during loading or hydration.
+
+- Prefer smooth skeletons or calm loading placeholders when needed.
+- Avoid layout jumping.
+- Avoid flashing content.
+- Avoid sudden visual shifts.
+- Transitions between loading and loaded states should feel smooth and stable.
